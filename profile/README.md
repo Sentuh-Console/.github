@@ -2,6 +2,8 @@
 
 **Internal developer platform untuk PT Sentuh Digital Teknologi.** Sentuh Console membantu tim mengelola project dan environment, serta layanan infrastruktur yang digunakan aplikasi dan perangkat.
 
+![Teknologi yang digunakan Sentuh Console](../assets/tech.png)
+
 ## Repositori
 
 | Repositori | Deskripsi | Teknologi utama |
